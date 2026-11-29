@@ -21,7 +21,8 @@
     { "name": "Xaero's Minimap", "url": "https://modrinth.com/mod/xaeros-minimap" },
     { "name": "Xaero's World Map", "url": "https://modrinth.com/mod/xaeros-world-map" },
     { "name": "JourneyMap", "url": "https://modrinth.com/mod/journeymap" },
-    { "name": "Entity Culling", "url": "https://modrinth.com/mod/entityculling" }
+    { "name": "Entity Culling", "url": "https://modrinth.com/mod/entityculling" },
+    { "name": "Create Fly", "url": "https://modrinth.com/mod/create-fly", "note": "1.4.1 or newer, not tested with a shader pack" }
   ],
   "cover": "12_holo_cube_bubble.jpg",
   "gallery": [
