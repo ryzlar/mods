@@ -1,0 +1,23 @@
+{
+  "name": "My Mod",
+  "summary": "One sentence that says what the mod does.",
+  "repo": "ryzlar/my-mod",
+  "accent": "#b48cff",
+  "tags": ["extra", "words", "for", "the", "search"],
+  "minecraft": ["1.21.8"],
+  "loaders": ["Fabric"],
+  "sides": "Client and server",
+  "license": "MIT",
+  "licenseUrl": "https://github.com/ryzlar/my-mod/blob/main/LICENSE",
+  "credits": "",
+  "requires": [
+    { "name": "Fabric API", "url": "https://modrinth.com/mod/fabric-api" }
+  ],
+  "worksWith": [],
+  "links": [],
+  "cover": "01.jpg",
+  "gallery": [
+    { "file": "01.jpg", "title": "Title of the picture", "text": "What you see in it." }
+  ],
+  "versions": {}
+}

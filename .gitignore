@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env*
+.npmrc
+.mcp.json
+.claude/
+*.pem
+*.key
+*.jar

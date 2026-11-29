@@ -1,0 +1,42 @@
+{
+  "name": "GLASS 2",
+  "summary": "Turn glass into live camera screens, hide your base behind a cloak, project holograms and walk into scanned places.",
+  "repo": "ryzlar/GeneralLaymansAestheticSpyingScreen",
+  "accent": "#3ce6ff",
+  "tags": ["camera", "security", "cloak", "invisible", "hologram", "decoy", "redstone", "technology"],
+  "minecraft": ["1.21.8"],
+  "loaders": ["Fabric"],
+  "sides": "Client and server",
+  "license": "LGPL-3.0",
+  "licenseUrl": "https://github.com/ryzlar/GeneralLaymansAestheticSpyingScreen/blob/master/COPYING.LESSER",
+  "credits": "Original GLASS by iChun. GLASS 2 by ryzlar.",
+  "requires": [
+    { "name": "Fabric Loader", "url": "https://fabricmc.net/use/installer/", "note": "0.17 or newer" },
+    { "name": "Fabric API", "url": "https://modrinth.com/mod/fabric-api" }
+  ],
+  "worksWith": [
+    { "name": "Sodium", "url": "https://modrinth.com/mod/sodium", "note": "0.7" },
+    { "name": "Iris", "url": "https://modrinth.com/mod/iris", "note": "With a shader pack on, cloaks work but camera screens only glow" },
+    { "name": "Distant Horizons", "url": "https://modrinth.com/mod/distanthorizons" },
+    { "name": "Xaero's Minimap", "url": "https://modrinth.com/mod/xaeros-minimap" },
+    { "name": "Xaero's World Map", "url": "https://modrinth.com/mod/xaeros-world-map" },
+    { "name": "JourneyMap", "url": "https://modrinth.com/mod/journeymap" },
+    { "name": "Entity Culling", "url": "https://modrinth.com/mod/entityculling" }
+  ],
+  "cover": "12_holo_cube_bubble.jpg",
+  "gallery": [
+    { "file": "12_holo_cube_bubble.jpg", "title": "Holo Cube: the bubble", "text": "A scanned room, set down on an island as a bubble you can walk into." },
+    { "file": "14_cloak_stages.jpg", "title": "Cloak field: step by step", "text": "The field rises over a bunker until only the hill is left." },
+    { "file": "01_live_screens.jpg", "title": "Live screens", "text": "A wall of GLASS Extensions showing a terminal's camera, live." },
+    { "file": "02_scene_selector.jpg", "title": "Scene Selector", "text": "Switch one screen between up to 8 cameras with a redstone pulse." },
+    { "file": "03_wireless_screen.jpg", "title": "Wireless Extensions", "text": "A floating screen between wireless extensions, with no glass in between." },
+    { "file": "05_cloak_bunker.jpg", "title": "Cloak field: the bunker", "text": "A bunker hidden inside a hill." },
+    { "file": "06_cloak_ship.jpg", "title": "Cloak field: the ship", "text": "With Cloak Amplifiers, a field can hide a whole ship." },
+    { "file": "07_simulation.jpg", "title": "Simulation", "text": "A room of GLASS building its picture around you." },
+    { "file": "08_holo_scanner.jpg", "title": "Holo Scanner", "text": "Mark an area of up to 32x32x32 blocks and scan it into a Projection Crystal." },
+    { "file": "09_hologram.jpg", "title": "Hologram", "text": "The scanned lighthouse, projected at full size." },
+    { "file": "10_holo_blue.jpg", "title": "Blue hologram", "text": "The same hologram in its blue look." },
+    { "file": "11_holo_cube_scan.jpg", "title": "Holo Cube: scanning", "text": "The cube digitizes the room around it." },
+    { "file": "13_glass_tome.jpg", "title": "GLASS Tome", "text": "The in-game guide, with live 3D scenes. Screenshot from an earlier version." }
+  ]
+}
